@@ -1,40 +1,27 @@
-<h1 align="center">hi, i'm Charan.</h1>
+<img src="assets/hero.svg" width="100%" alt="Terminal running charan.js. It throws 'BuilderError: cannot stop building'. The debugger says: not a bug, just how Charan ships. Charan Reddy, software engineer.">
 
 <p align="center">
-  <strong>software engineer · always building. always learning.</strong>
+  <a href="https://charanme.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/puchala-charanreddy">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/charanstwt">X</a> &nbsp;·&nbsp;
+  <a href="mailto:charanreddy.puchala@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="https://charanme.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-visit-111827?style=flat-square&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/puchala-charanreddy"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/charanstwt"><img alt="X" src="https://img.shields.io/badge/X-follow-000000?style=flat-square&logo=x&logoColor=white"></a>
-  <a href="mailto:charanreddy.puchala@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say%20hello-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-</p>
-
-I enjoy taking ideas from start to finish and making them actually work.
-projects
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/charanreddy-git/bingo">Bug Bingo ↗</a></h3>
-      <p>A live competitive debugging platform.</p>
-      <sub>Bun · PostgreSQL · JavaScript</sub>
+    <td width="50%">
+      <a href="https://github.com/charanreddy-git/bingo">
+        <img src="assets/bingo.svg" width="100%" alt="Bug Bingo, a live competitive debugging platform: a bingo card of classic bugs stamped until five in a row. Built with Bun, PostgreSQL and JavaScript.">
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/charanreddy-git/daysalep">DaySale ↗</a></h3>
-      <p>Instant daily sales summaries, built for my dad's company.</p>
-      <sub>Node.js · Python · Flask</sub>
+    <td width="50%">
+      <a href="https://github.com/charanreddy-git/daysalep">
+        <img src="assets/receipt.svg" width="100%" alt="DaySale, instant daily sales summaries, shown as a printing receipt with sample data. Built for my dad's company with Node.js, Python and Flask.">
+      </a>
     </td>
   </tr>
 </table>
 
-<details>
-  <summary><strong>a little more about me</strong></summary>
-  <p>I like building useful things, learning by doing, and seeing ideas through to working software.</p>
-</details>
+<p align="center">I enjoy taking ideas from start to finish and making them actually work.</p>
 
-<p align="center">
-  <a href="https://charanme.vercel.app">portfolio</a> ·
-  <a href="https://github.com/charanreddy-git">github</a> ·
-  <a href="mailto:charanreddy.puchala@gmail.com">say hello</a>
-</p>
+<a href="mailto:charanreddy.puchala@gmail.com"><img src="assets/footer.svg" width="100%" alt="charan@github: say hello. Exit code 0."></a>
