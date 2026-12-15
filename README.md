@@ -1,27 +1,26 @@
-<img src="assets/hero.svg" width="100%" alt="Terminal running charan.js. It throws 'BuilderError: cannot stop building'. The debugger says: not a bug, just how Charan ships. Charan Reddy, software engineer.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" width="100%" alt="Charan Reddy, software engineer in Hyderabad. Screenshots of two sites he built: LabullMed and DaySale.">
+</picture>
 
-<p align="center">
-  <a href="https://charanme.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/puchala-charanreddy">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://x.com/charanstwt">X</a> &nbsp;·&nbsp;
-  <a href="mailto:charanreddy.puchala@gmail.com">Email</a>
-</p>
+<br>
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/charanreddy-git/bingo">
-        <img src="assets/bingo.svg" width="100%" alt="Bug Bingo, a live competitive debugging platform: a bingo card of classic bugs stamped until five in a row. Built with Bun, PostgreSQL and JavaScript.">
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/charanreddy-git/daysalep">
-        <img src="assets/receipt.svg" width="100%" alt="DaySale, instant daily sales summaries, shown as a printing receipt with sample data. Built for my dad's company with Node.js, Python and Flask.">
-      </a>
-    </td>
-  </tr>
-</table>
+**Projects**
 
-<p align="center">I enjoy taking ideas from start to finish and making them actually work.</p>
+**[Bug Bingo](https://github.com/charanreddy-git/bingo)** — A debugging game where students fix code to complete a bingo board. Includes automated judging and a leaderboard.<br>
+<sub>Bun · PostgreSQL · JavaScript</sub>
 
-<a href="mailto:charanreddy.puchala@gmail.com"><img src="assets/footer.svg" width="100%" alt="charan@github: say hello. Exit code 0."></a>
+**[DaySale](https://daysale.vercel.app)** ([code](https://github.com/charanreddy-git/daysalep)) — I built this for my dad's company. It turns the daily sales report into a text he can send.<br>
+<sub>Python · Flask · HTML/CSS/JavaScript</sub>
+
+**Freelance**
+
+**[LabullMed](https://labullmed.in)** — A website for a pharmaceutical company in Telangana, with an enquiry form for pharmacies and distributors.<br>
+<sub>HTML · CSS · JavaScript</sub>
+
+**EAPCET Prep** — Students can take timed EAMCET practice tests, save their answers and flag questions for review.<br>
+<sub>React · TypeScript · Vite</sub>
+
+<br>
+
+[Portfolio](https://charanme.vercel.app) · [LinkedIn](https://www.linkedin.com/in/puchala-charanreddy) · [X](https://x.com/charanstwt) · [Email](mailto:charanreddy.puchala@gmail.com)
