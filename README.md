@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img src="assets/hero-light.png" width="100%" alt="Charan Reddy, software engineer in Hyderabad. Screenshots of two sites he built: LabullMed and DaySale.">
+  <img src="assets/hero-light.png" width="100%" alt="Charan Reddy, software engineer in Hyderabad. Screenshots of three things he built: LabullMed, Bug Bingo and DaySale.">
 </picture>
 
 <br>
